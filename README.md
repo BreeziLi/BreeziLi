@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<p align="center">Hi, I’m <strong>BreeziLi</strong>. I build open-source tools for writing code and making art with AI.</p>
+<p align="center">Hi, I’m <strong>BreeziLi</strong>.</p>
 
 <p>
   <a href="https://github.com/BreeziLi/CSwarm"><img align="left" width="44" src="./assets/swarm.png" alt="CSwarm"></a>
