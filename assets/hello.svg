@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="48" viewBox="0 0 130 24" shape-rendering="crispEdges" role="img" aria-label="Hi, I’m BreeziLi.">
+  <title>Hi, I’m BreeziLi.</title>
+  <style>
+    .pen {opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .g1 {animation:k1 9s steps(1,end) infinite}
+      @keyframes k1 {0%,96% {opacity:0} 1.45% {opacity:1}}
+      .g2 {animation:k2 9s steps(1,end) infinite}
+      @keyframes k2 {0%,96% {opacity:0} 2.9% {opacity:1}}
+      .g4 {animation:k4 9s steps(1,end) infinite}
+      @keyframes k4 {0%,96% {opacity:0} 7.55% {opacity:1}}
+      .g5 {animation:k5 9s steps(1,end) infinite}
+      @keyframes k5 {0%,96% {opacity:0} 9% {opacity:1}}
+      .g6 {animation:k6 9s steps(1,end) infinite}
+      @keyframes k6 {0%,96% {opacity:0} 10.45% {opacity:1}}
+      .g8 {animation:k8 9s steps(1,end) infinite}
+      @keyframes k8 {0%,96% {opacity:0} 15.10% {opacity:1}}
+      .g9 {animation:k9 9s steps(1,end) infinite}
+      @keyframes k9 {0%,96% {opacity:0} 16.55% {opacity:1}}
+      .g10 {animation:k10 9s steps(1,end) infinite}
+      @keyframes k10 {0%,96% {opacity:0} 18.00% {opacity:1}}
+      .g11 {animation:k11 9s steps(1,end) infinite}
+      @keyframes k11 {0%,96% {opacity:0} 19.45% {opacity:1}}
+      .g12 {animation:k12 9s steps(1,end) infinite}
+      @keyframes k12 {0%,96% {opacity:0} 20.90% {opacity:1}}
+      .g13 {animation:k13 9s steps(1,end) infinite}
+      @keyframes k13 {0%,96% {opacity:0} 22.35% {opacity:1}}
+      .g14 {animation:k14 9s steps(1,end) infinite}
+      @keyframes k14 {0%,96% {opacity:0} 23.80% {opacity:1}}
+      .g15 {animation:k15 9s steps(1,end) infinite}
+      @keyframes k15 {0%,96% {opacity:0} 25.25% {opacity:1}}
+      .g16 {animation:k16 9s steps(1,end) infinite}
+      @keyframes k16 {0%,96% {opacity:0} 26.70% {opacity:1}}
+      .pen {animation:write 9s steps(1,end) infinite}
+      @keyframes write { 0%,96% {opacity:1;transform:translateX(6px)} 1.45% {transform:translateX(8px)} 2.9% {transform:translateX(11px)} 7.55% {transform:translateX(17px)} 9% {transform:translateX(20px)} 10.45% {transform:translateX(26px)} 15.10% {transform:translateX(34px)} 16.55% {transform:translateX(39px)} 18.00% {transform:translateX(44px)} 19.45% {transform:translateX(49px)} 20.90% {transform:translateX(54px)} 22.35% {transform:translateX(56px)} 23.80% {transform:translateX(61px)} 25.25% {transform:translateX(63px)} 26.70% {transform:translateX(66px)} 33% {opacity:0} }
+      .heart {animation:beat 9s steps(4,end) infinite;transform-origin:102px 12px}
+      @keyframes beat {0%,31%,97%,100% {transform:scale(0)} 36%,41% {transform:scale(1.25)} 38%,45%,71%,81%,94% {transform:scale(1)} 76% {transform:scale(1.2)} }
+      .spark {animation:glow 2.25s steps(3,end) infinite}
+      @keyframes glow {0%,100% {opacity:.5} 45% {opacity:1} 80% {opacity:.08}}
+    }
+  </style>
+  <path fill="#21304d" d="M13 2h104v2h3v3h2v11h-2v3h-3v2H13v-2h-3v-3H8V7h2V4h3z"/>
+  <path fill="#83cbd0" d="M14 4h102v2h2v2h2v9h-2v2h-2v2H14v-2h-2v-2h-2V8h2V6h2z"/>
+  <path fill="#fff7dc" d="M14 4h102v2h2v2h2v7h-2v2h-2v2H14v-2h-2v-2h-2V8h2V6h2z"/>
+  <g transform="translate(27 8)" fill="#202b4c">
+    <path class="g0" d="M0 0h1v1h-1zM4 0h1v1h-1zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM0 3h5v1h-5zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1z"/>
+    <path class="g1" d="M6 0h1v1h-1zM6 2h1v1h-1zM6 3h1v1h-1zM6 4h1v1h-1zM6 5h1v1h-1zM6 6h1v1h-1z"/>
+    <path class="g2" d="M9 5h1v1h-1zM9 6h1v1h-1zM8 7h1v1h-1z"/>
+    <path class="g4" d="M13 0h3v1h-3zM14 1h1v1h-1zM14 2h1v1h-1zM14 3h1v1h-1zM14 4h1v1h-1zM14 5h1v1h-1zM13 6h3v1h-3z"/>
+    <path class="g5" d="M18 0h1v1h-1zM18 1h1v1h-1zM17 2h1v1h-1z"/>
+    <path class="g6" d="M20 2h2v1h-2zM23 2h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM24 5h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1z"/>
+    <path class="g8" d="M28 0h4v1h-4zM28 1h1v1h-1zM32 1h1v1h-1zM28 2h1v1h-1zM32 2h1v1h-1zM28 3h4v1h-4zM28 4h1v1h-1zM32 4h1v1h-1zM28 5h1v1h-1zM32 5h1v1h-1zM28 6h4v1h-4z"/>
+    <path class="g9" d="M34 2h1v1h-1zM36 2h2v1h-2zM34 3h2v1h-2zM34 4h1v1h-1zM34 5h1v1h-1zM34 6h1v1h-1z"/>
+    <path class="g10" d="M40 2h2v1h-2zM39 3h1v1h-1zM42 3h1v1h-1zM39 4h4v1h-4zM39 5h1v1h-1zM40 6h3v1h-3z"/>
+    <path class="g11" d="M45 2h2v1h-2zM44 3h1v1h-1zM47 3h1v1h-1zM44 4h4v1h-4zM44 5h1v1h-1zM45 6h3v1h-3z"/>
+    <path class="g12" d="M49 2h4v1h-4zM52 3h1v1h-1zM50 4h2v1h-2zM49 5h1v1h-1zM49 6h4v1h-4z"/>
+    <path class="g13" d="M54 0h1v1h-1zM54 2h1v1h-1zM54 3h1v1h-1zM54 4h1v1h-1zM54 5h1v1h-1zM54 6h1v1h-1z"/>
+    <path class="g14" d="M56 0h1v1h-1zM56 1h1v1h-1zM56 2h1v1h-1zM56 3h1v1h-1zM56 4h1v1h-1zM56 5h1v1h-1zM56 6h4v1h-4z"/>
+    <path class="g15" d="M61 0h1v1h-1zM61 2h1v1h-1zM61 3h1v1h-1zM61 4h1v1h-1zM61 5h1v1h-1zM61 6h1v1h-1z"/>
+    <path class="g16" d="M63 5h2v1h-2zM63 6h2v1h-2z"/>
+    <path class="pen" fill="#e07833" d="M0 0h1v8H0z"/>
+  </g>
+  <g class="heart">
+    <path fill="#893443" d="M98 8h3v1h2V8h3v1h1v4h-1v1h-1v1h-1v1h-1v1h-2v-1h-1v-1h-1v-1h-1v-1h-1V9h1z"/>
+    <path fill="#ff6759" d="M98 9h3v1h2V9h3v4h-1v1h-1v1h-1v1h-2v-1h-1v-1h-1v-1h-1z"/>
+    <path fill="#ffd99e" d="M99 10h2v1h-1v1h-1z"/>
+  </g>
+  <path class="spark" fill="#f1aa2b" d="M3 8h1v3h2v1H4v3H3v-3H1v-1h2zM126 5h1v2h2v1h-2v2h-1V8h-2V7h2z"/>
+</svg>

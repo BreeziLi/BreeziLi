@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 22 22" shape-rendering="crispEdges" fill="#202842">
+  <title>拾光 · Day and night prints</title>
+  <style>
+    .night {opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .print {animation:turn 3.6s steps(4,end) infinite;transform-origin:9px 13px}
+      .night {animation:scene 7.2s steps(1,end) infinite}
+      .flash {animation:spark 3.6s steps(2,end) infinite;transform-origin:18.5px 5.5px}
+    }
+    @keyframes turn {
+      0%,62%,100% {transform:translate(0,0)}
+      72% {transform:translate(2px,-4px)}
+      80% {transform:translate(2px,-4px) scaleX(.125)}
+      88% {transform:translate(2px,-4px)}
+    }
+    @keyframes scene {0%,90% {opacity:0} 40% {opacity:1}}
+    @keyframes spark {
+      0%,25%,96%,100% {transform:scale(1)}
+      34%,67% {transform:scale(.52)}
+      74%,87% {transform:scale(0)}
+      93% {transform:scale(1.15)}
+    }
+  </style>
+  <path d="M4 6h3V5h4V4h4V3h2v1h1v3h1v4h1v4h1v3h-1v1h-4v1h-4v1H8v-3H7v-4H6v-4H5V7H4z"/>
+  <path fill="#ffbf3e" d="M7 7h4V6h4V5h1v3h1v4h1v3h1v2h-4v1h-5v-4H9v-4H8V8H7z"/>
+  <g class="print">
+    <path d="M2 5h14v1h1v14h-1v1H2v-1H1V6h1z"/>
+    <path fill="#fff7dc" d="M3 6h12v1h1v12h-1v1H3v-1H2V7h1z"/>
+    <path fill="#f2c6a7" d="M10 18h4v1h-4zM2 17h1v2H2z"/>
+    <path fill="#4581bd" d="M3 8h12v9H3z"/>
+    <path fill="#93ebf2" d="M3 10h12v4H3z"/>
+    <path fill="#fff2a3" d="M10 9h3v1h1v2h-1v1h-3v-1H9v-2h1z"/>
+    <path fill="#1a706f" d="M3 14h1v-1h1v-1h2v1h1v1h1v1h1v1h5v1H3z"/>
+    <path fill="#49b189" d="M3 15h4v1h1v1H3z"/>
+    <path fill="#fff7dc" d="M11 14h3v1h-3z"/>
+    <g class="night">
+      <path fill="#34316b" d="M3 8h12v9H3z"/>
+      <path fill="#9365ab" d="M3 12h12v2H3z"/>
+      <path fill="#477cc6" d="M3 14h12v3H3z"/>
+      <path fill="#fff2a3" d="M6 9h1v2h2v1H6v-1H5v-1h1zM10 10h1v1h-1zM13 9h1v1h-1z"/>
+      <path fill="#93ebf2" d="M5 14h3v1H5zM6 16h3v1H6z"/>
+      <path d="M8 16h1v-1h1v-1h1v-1h1v-1h1v1h1v1h1v3H8z"/>
+    </g>
+  </g>
+  <g class="flash">
+    <path fill="#ffbf3e" d="M18 2h1v2h1v1h2v1h-2v1h-1v2h-1V7h-1V6h-2V5h2V4h1z"/>
+    <path fill="#fff7dc" d="M18 4h1v1h1v1h-1v1h-1V6h-1V5h1z"/>
+  </g>
+</svg>
